@@ -60,12 +60,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "silk_over_copper|62500000|152500000|47332f36-02fd-4d6a-9653-d0794885234b|1f4b4a70-1bfe-46ab-9c3b-2990d2067268",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -688,7 +683,7 @@
         "uuid": "1ac843a2-b018-4f05-9c7c-f861332ffc39"
       }
     ],
-    "used_designators": "#FLG1,H9",
+    "used_designators": "H14,H25,H28-29,H36-38",
     "variants": []
   },
   "sheets": [

@@ -1375,6 +1375,12 @@
 		(uuid "4f55b654-7fc0-4f1d-bc3c-a16daed8fef2")
 	)
 	(junction
+		(at 132.08 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fcf3005-a706-4406-ad1f-b21413595ef7")
+	)
+	(junction
 		(at 161.29 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1433,12 +1439,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5bb7fdf-90a6-42d5-bf25-689ae331ac78")
-	)
-	(junction
-		(at 40.64 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc042c33-2541-4ade-81e1-c3432bc0ca45")
 	)
 	(junction
 		(at 133.35 62.23)
@@ -1568,16 +1568,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 80.01) (xy 54.61 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "709b1366-1544-4a71-ba80-d4bdba8c36ad")
-	)
-	(wire
-		(pts
 			(xy 21.59 53.34) (xy 29.21 53.34)
 		)
 		(stroke
@@ -1595,6 +1585,16 @@
 			(type default)
 		)
 		(uuid "77762124-f09c-417a-a53c-775f90a618b1")
+	)
+	(wire
+		(pts
+			(xy 132.08 29.21) (xy 139.7 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a53a990-7845-41a5-9593-ea9feb98ddc9")
 	)
 	(wire
 		(pts
@@ -2315,7 +2315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_attv_RD901F"
 			(at 139.7 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2437,6 +2437,96 @@
 		)
 	)
 	(symbol
+		(lib_id "SynthStuff:MountingHole_Pot")
+		(at 139.7 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b1489f4-e9bc-4b75-bfe2-c3e53011bbd6")
+		(property "Reference" "H14"
+			(at 142.24 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWM"
+			(at 142.24 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_P110KH1"
+			(at 139.7 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pot Mounting Hole"
+			(at 142.24 27.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Function" "ff"
+			(at 139.7 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "663f513b-2abc-410c-aa9d-94cd98345603")
+		)
+		(instances
+			(project "DMH_VCSSO_10cm_PANEL"
+				(path "/1ac843a2-b018-4f05-9c7c-f861332ffc39"
+					(reference "H14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SynthStuff:MountingHole_Selector")
 		(at 77.47 52.07 0)
 		(unit 1)
@@ -2459,7 +2549,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Ocatve"
+		(property "Value" "Octave"
 			(at 80.01 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2710,7 +2800,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_attv_P110KH1"
 			(at 166.37 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2835,6 +2925,80 @@
 		)
 	)
 	(symbol
+		(lib_id "SynthStuff:MountingHole_Trimpot")
+		(at 152.4 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41b2e3b2-561a-442e-b59c-f5c7456a8c61")
+		(property "Reference" "H28"
+			(at 154.94 163.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3"
+			(at 154.94 166.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SynthStuff:MountingHole_TrimPot"
+			(at 152.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole Trimpot"
+			(at 166.116 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DMH_VCSSO_10cm_PANEL"
+				(path "/1ac843a2-b018-4f05-9c7c-f861332ffc39"
+					(reference "H28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SynthStuff:MountingHole_Jack6.35mm_v2")
 		(at 81.28 99.06 0)
 		(unit 1)
@@ -2914,8 +3078,8 @@
 		)
 	)
 	(symbol
-		(lib_id "SynthStuff:MountingHole_ToggleSwitch")
-		(at 54.61 76.2 0)
+		(lib_id "SynthStuff:MountingHole_Jack6.35mm_v2")
+		(at 109.22 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2924,9 +3088,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5e0bbe55-ac1c-4628-8fee-3db6f1f37416")
-		(property "Reference" "H28"
-			(at 57.15 74.9299 0)
+		(uuid "47b45110-9c0f-4d10-b6b1-8608b507d50c")
+		(property "Reference" "H25"
+			(at 111.76 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2936,8 +3100,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Octave"
-			(at 57.15 77.4699 0)
+		(property "Value" "PWM"
+			(at 111.76 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2947,8 +3111,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Toggle_Switch_TE_Cutout"
-			(at 54.61 76.2 0)
+		(property "Footprint" "SynthStuff:Jack_6.35mm_Cutout_v3"
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2959,7 +3123,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 76.2 0)
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2969,24 +3133,98 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 54.61 76.2 0)
-			(hide yes)
+		(property "Description" "Jack 6.35mm"
+			(at 111.76 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(pin "1"
-			(uuid "5481676f-3e6f-4b2f-b8ee-caea25dba08e")
+			(uuid "cff76670-c331-4a8e-b5ce-a7e5e1d362cc")
 		)
 		(instances
 			(project "DMH_VCSSO_10cm_PANEL"
 				(path "/1ac843a2-b018-4f05-9c7c-f861332ffc39"
-					(reference "H28")
+					(reference "H25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SynthStuff:MountingHole_Trimpot")
+		(at 152.4 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ebc14b2-87aa-451a-bcc1-80099f223e27")
+		(property "Reference" "H37"
+			(at 154.94 201.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6"
+			(at 154.94 204.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SynthStuff:MountingHole_TrimPot"
+			(at 152.4 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole Trimpot"
+			(at 165.862 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DMH_VCSSO_10cm_PANEL"
+				(path "/1ac843a2-b018-4f05-9c7c-f861332ffc39"
+					(reference "H37")
 					(unit 1)
 				)
 			)
@@ -3026,7 +3264,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_attv_P110KH1"
 			(at 106.68 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3151,85 +3389,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SynthStuff:MountingHole_Jack6.35mm_Output_v2")
-		(at 109.22 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6b506fb4-a951-4eac-9e86-e22e2276f963")
-		(property "Reference" "H14"
-			(at 111.76 107.9499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Tri"
-			(at 111.76 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SynthStuff:Jack_6.35mm_Cutout_Output_v6"
-			(at 109.22 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jack 6.35mm Output"
-			(at 111.76 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "410819bc-7ae6-4770-9113-d86013f85a47")
-		)
-		(instances
-			(project "DMH_VCSSO_10cm_PANEL"
-				(path "/1ac843a2-b018-4f05-9c7c-f861332ffc39"
-					(reference "H14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "SynthStuff:MountingHole_ToggleSwitch")
 		(at 26.67 76.2 0)
 		(unit 1)
@@ -3252,7 +3411,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Bus CV"
+		(property "Value" "Range"
 			(at 29.21 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3310,7 +3469,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:MountingHole_Trimpot")
-		(at 171.45 16.51 0)
+		(at 152.4 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3320,7 +3479,7 @@
 		(dnp no)
 		(uuid "740fff64-676d-41f0-a722-816cdcc9e896")
 		(property "Reference" "H21"
-			(at 173.99 15.2399 0)
+			(at 154.94 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3330,8 +3489,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "V/Oct"
-			(at 173.99 17.7799 0)
+		(property "Value" "1"
+			(at 154.94 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3342,7 +3501,7 @@
 			)
 		)
 		(property "Footprint" "SynthStuff:MountingHole_TrimPot"
-			(at 171.45 16.51 0)
+			(at 152.4 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3353,7 +3512,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 16.51 0)
+			(at 152.4 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3364,7 +3523,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole Trimpot"
-			(at 185.166 20.32 0)
+			(at 166.116 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3389,9 +3548,9 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "743ef76d-c1de-4c63-a3c7-6323bb236be7")
 		(property "Reference" "J1"
@@ -3484,7 +3643,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Detune"
+		(property "Value" "Tune"
 			(at 109.22 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3639,7 +3798,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Tune"
+		(property "Value" "Detune"
 			(at 139.7 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3697,7 +3856,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:MountingHole_Trimpot")
-		(at 171.45 46.99 0)
+		(at 152.4 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3705,9 +3864,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9992cdc9-9cb7-4bb1-ba67-65a9b7d439eb")
-		(property "Reference" "H24"
-			(at 173.99 45.7199 0)
+		(uuid "91fd3222-6573-49f8-ac41-58164d1c000b")
+		(property "Reference" "H36"
+			(at 154.94 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3717,8 +3876,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PW Range"
-			(at 173.99 48.2599 0)
+		(property "Value" "5"
+			(at 154.94 191.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3729,7 +3888,7 @@
 			)
 		)
 		(property "Footprint" "SynthStuff:MountingHole_TrimPot"
-			(at 171.45 46.99 0)
+			(at 152.4 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3740,7 +3899,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 46.99 0)
+			(at 152.4 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3751,7 +3910,155 @@
 			)
 		)
 		(property "Description" "Mounting Hole Trimpot"
-			(at 184.912 50.8 0)
+			(at 166.116 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DMH_VCSSO_10cm_PANEL"
+				(path "/1ac843a2-b018-4f05-9c7c-f861332ffc39"
+					(reference "H36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SynthStuff:MountingHole_Trimpot")
+		(at 152.4 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92d306ba-5ec9-4be1-ae61-406075bc0149")
+		(property "Reference" "H38"
+			(at 154.94 214.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "7"
+			(at 154.94 217.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SynthStuff:MountingHole_TrimPot"
+			(at 152.4 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole Trimpot"
+			(at 165.862 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DMH_VCSSO_10cm_PANEL"
+				(path "/1ac843a2-b018-4f05-9c7c-f861332ffc39"
+					(reference "H38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SynthStuff:MountingHole_Trimpot")
+		(at 152.4 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9992cdc9-9cb7-4bb1-ba67-65a9b7d439eb")
+		(property "Reference" "H24"
+			(at 154.94 151.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2"
+			(at 154.94 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SynthStuff:MountingHole_TrimPot"
+			(at 152.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole Trimpot"
+			(at 165.862 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3958,7 +4265,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Medium"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_P110KH1"
 			(at 139.7 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3989,6 +4296,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Function" "ff"
+			(at 139.7 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4025,7 +4343,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Fine Range"
+		(property "Value" "Range"
 			(at 173.99 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4078,6 +4396,80 @@
 		)
 	)
 	(symbol
+		(lib_id "SynthStuff:MountingHole_Trimpot")
+		(at 152.4 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8407b1a-66fd-4ffa-8665-35d954f3f2b2")
+		(property "Reference" "H29"
+			(at 154.94 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4"
+			(at 154.94 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SynthStuff:MountingHole_TrimPot"
+			(at 152.4 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole Trimpot"
+			(at 165.862 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DMH_VCSSO_10cm_PANEL"
+				(path "/1ac843a2-b018-4f05-9c7c-f861332ffc39"
+					(reference "H29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SynthStuff:MountingHole_Jack6.35mm_v2")
 		(at 109.22 99.06 0)
 		(unit 1)
@@ -4100,7 +4492,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Detune"
+		(property "Value" "Tune"
 			(at 111.76 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4413,7 +4805,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Tune"
+		(property "Value" "Detune"
 			(at 109.22 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
