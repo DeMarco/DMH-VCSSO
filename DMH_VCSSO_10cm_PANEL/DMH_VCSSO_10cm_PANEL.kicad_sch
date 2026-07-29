@@ -2470,7 +2470,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_P110KH1"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_attv_RD901F"
 			(at 139.7 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4265,7 +4265,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_P110KH1"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_attv_RK09L"
 			(at 139.7 41.91 0)
 			(hide yes)
 			(show_name no)
