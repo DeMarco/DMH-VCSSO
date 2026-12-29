@@ -891,6 +891,46 @@
 			(embedded_fonts no)
 		)
 	)
+	(text_box "VCO 3 output shall also be a mix output. VCOs 1 and 2 will be disconnected from it when a cable is plugged.\n\nAmp faders have no influence on the Mix knob in the main module.\n\nFreq faders are for tuning. The Tune and Detune knobs positions in the main module are summed to these Freq faders.\n\nFM inputs shall be buffered and calibratable to match same V/Oct as input from the main module."
+		(exclude_from_sim no)
+		(at 25.4 63.5 0)
+		(size 49.53 33.02)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0642247a-330b-4b70-bce0-519582d293a2")
+	)
+	(text_box "30mm Faders:\n\nhttps://nl.mouser.com/en/c/passive-components/potentiometers-trimmers-rheostats/slide-potentiometers/?q=PTA3043&resistance=100%20kOhms&taper=Linear&instock=y\n\nCaps:\n\nhttps://www.amazon.nl/-/en/Rebower-Potentiometer-Straight-Sliding-Switch/dp/B0CXGXGT15/ref=sr_1_10?dib=eyJ2IjoiMSJ9.Ng6RUYLP4rx5dtZEdok2mKUlKnb6i2CMSu6Q912OCDO1U9o7_bYSNUmvWkhl2FDhsM5dq9umPS8m7tL41EgRJ33GKM-EcmW2S8RuzqXKux04ozMwqtBz8zWWykDoYfBEMF8mcV0kCsOBpGsoILclTD8y1C1ER7vLic6tyqY-ez_9FIQUXckrEqFy2h358jNgw7Oz4Rbm8GGWeS0IEEgFE9JY-rbzWsYlo7O6AbPNE-4F3hJeaj6pM3AX0uZQfUtsWcEuPuRHWFEpmrccjX1rV1kHwbvg1iEb9RGTfq1mvK0.dDb4iBQtPxDP1bvOMFVxOhdGbPUurNzkn1jyzlbCF68&dib_tag=se&keywords=fader+cap&qid=1798551988&sr=8-10"
+		(exclude_from_sim no)
+		(at 20.32 19.05 0)
+		(size 97.79 16.2161)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "465f0254-f619-4cae-84cd-b9a1cb6d9ad4")
+	)
 	(text_box "The Mode switch shall be of (On)-Off-(On) type.\n\nPress it down to cycle between VCA modes:\n	Unipolar (CV range is 0V to 10V)\n	Auto bipolar (center point = half CV amplitude)\n	Fixed bipolar (center point = 5V)\n\nPress it up to select the wave form\n\nRealize both functions by using CMOS switches and shift registers, and by tying switch center pin to GND."
 		(exclude_from_sim no)
 		(at 127 50.4723 0)
@@ -1589,7 +1629,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:MountingHole_Fader")
-		(at 63.5 153.67 0)
+		(at 63.5 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1600,7 +1640,7 @@
 		(fields_autoplaced yes)
 		(uuid "01e2df80-a588-4195-b271-84fdc7370f2d")
 		(property "Reference" "H5"
-			(at 66.04 149.8599 0)
+			(at 66.04 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1611,7 +1651,7 @@
 			)
 		)
 		(property "Value" "Freq 1"
-			(at 66.04 152.4 0)
+			(at 66.04 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1625,7 +1665,7 @@
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA3043_Single_Slide"
-			(at 63.5 153.67 0)
+			(at 63.5 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1636,7 +1676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 153.67 0)
+			(at 63.5 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1647,7 +1687,7 @@
 			)
 		)
 		(property "Description" "Fader Mounting Hole"
-			(at 66.04 154.9399 0)
+			(at 66.04 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2017,7 +2057,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "V/Oct 3"
+		(property "Value" "FM 3"
 			(at 142.24 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2160,7 +2200,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:MountingHole_Fader")
-		(at 101.6 166.37 0)
+		(at 101.6 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2171,7 +2211,7 @@
 		(fields_autoplaced yes)
 		(uuid "3c60ec61-1573-445e-88c7-5641d5ab9e27")
 		(property "Reference" "H9"
-			(at 104.14 162.5599 0)
+			(at 104.14 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2182,7 +2222,7 @@
 			)
 		)
 		(property "Value" "Amp 2"
-			(at 104.14 165.1 0)
+			(at 104.14 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2196,7 +2236,7 @@
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA3043_Single_Slide"
-			(at 101.6 166.37 0)
+			(at 101.6 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2207,7 +2247,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 166.37 0)
+			(at 101.6 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2218,7 +2258,7 @@
 			)
 		)
 		(property "Description" "Fader Mounting Hole"
-			(at 104.14 167.6399 0)
+			(at 104.14 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2263,7 +2303,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "V/Oct 1"
+		(property "Value" "FM 1"
 			(at 66.04 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2427,7 +2467,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "V/Oct 2"
+		(property "Value" "FM 2"
 			(at 104.14 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2648,7 +2688,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:MountingHole_Fader")
-		(at 101.6 153.67 0)
+		(at 101.6 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2659,7 +2699,7 @@
 		(fields_autoplaced yes)
 		(uuid "5c63ebff-5711-4311-ac66-0b8bca40e7d4")
 		(property "Reference" "H6"
-			(at 104.14 149.8599 0)
+			(at 104.14 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2670,7 +2710,7 @@
 			)
 		)
 		(property "Value" "Freq 2"
-			(at 104.14 152.4 0)
+			(at 104.14 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2684,7 +2724,7 @@
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA3043_Single_Slide"
-			(at 101.6 153.67 0)
+			(at 101.6 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2695,7 +2735,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 153.67 0)
+			(at 101.6 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2706,7 +2746,7 @@
 			)
 		)
 		(property "Description" "Fader Mounting Hole"
-			(at 104.14 154.9399 0)
+			(at 104.14 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2808,7 +2848,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:MountingHole_Fader")
-		(at 139.7 166.37 0)
+		(at 139.7 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2819,7 +2859,7 @@
 		(fields_autoplaced yes)
 		(uuid "64b59ca9-a9fa-4c20-a6d9-5e29f13c431d")
 		(property "Reference" "H10"
-			(at 142.24 162.5599 0)
+			(at 142.24 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2830,7 +2870,7 @@
 			)
 		)
 		(property "Value" "Amp 3"
-			(at 142.24 165.1 0)
+			(at 142.24 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2844,7 +2884,7 @@
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA3043_Single_Slide"
-			(at 139.7 166.37 0)
+			(at 139.7 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2855,7 +2895,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 166.37 0)
+			(at 139.7 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2866,7 +2906,7 @@
 			)
 		)
 		(property "Description" "Fader Mounting Hole"
-			(at 142.24 167.6399 0)
+			(at 142.24 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3133,7 +3173,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:MountingHole_Fader")
-		(at 139.7 153.67 0)
+		(at 139.7 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3144,7 +3184,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb6f640c-11b4-4be9-947a-1287575ee759")
 		(property "Reference" "H7"
-			(at 142.24 149.8599 0)
+			(at 142.24 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3155,7 +3195,7 @@
 			)
 		)
 		(property "Value" "Freq 3"
-			(at 142.24 152.4 0)
+			(at 142.24 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3169,7 +3209,7 @@
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA3043_Single_Slide"
-			(at 139.7 153.67 0)
+			(at 139.7 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3180,7 +3220,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 153.67 0)
+			(at 139.7 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3191,7 +3231,7 @@
 			)
 		)
 		(property "Description" "Fader Mounting Hole"
-			(at 142.24 154.9399 0)
+			(at 142.24 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3297,7 +3337,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:MountingHole_Fader")
-		(at 63.5 166.37 0)
+		(at 63.5 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3308,7 +3348,7 @@
 		(fields_autoplaced yes)
 		(uuid "db8d5d5a-0921-4f21-b1c9-1246b6adad32")
 		(property "Reference" "H8"
-			(at 66.04 162.5599 0)
+			(at 66.04 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3319,7 +3359,7 @@
 			)
 		)
 		(property "Value" "Amp 1"
-			(at 66.04 165.1 0)
+			(at 66.04 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3333,7 +3373,7 @@
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA3043_Single_Slide"
-			(at 63.5 166.37 0)
+			(at 63.5 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3344,7 +3384,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 166.37 0)
+			(at 63.5 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3355,7 +3395,7 @@
 			)
 		)
 		(property "Description" "Fader Mounting Hole"
-			(at 66.04 167.6399 0)
+			(at 66.04 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
